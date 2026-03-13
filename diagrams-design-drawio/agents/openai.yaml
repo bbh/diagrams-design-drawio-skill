@@ -1,0 +1,4 @@
+interface:
+  display_name: "draw.io Diagram XML"
+  short_description: "Design and validate draw.io XML diagrams"
+  default_prompt: "Use $diagrams-design-drawio to design or repair a valid uncompressed draw.io XML diagram from concrete requirements."
